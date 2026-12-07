@@ -23,7 +23,7 @@ composer require hitsteps/contao-analytics
 
 ## Setup
 
-1. Add your code to `config/config.yaml` of your website. The 37-character site code, its first 32 characters or the whole snippet all work:
+1. Copy your site code: the 32 characters that follow `code=` in the tracking code, in the Tracking Code section of your Hitsteps site settings. Add it to `config/config.yaml` of your website (create the file if it does not exist yet):
 
 ```yaml
 hitsteps:
