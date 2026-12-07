@@ -1,0 +1,12 @@
+services:
+    Hitsteps\ContaoAnalytics\EventListener\InjectLoaderListener:
+        arguments:
+            $scopeMatcher: '@contao.routing.scope_matcher'
+            $code: '%hitsteps.code%'
+            $envCode: '%env(default::HITSTEPS_CODE)%'
+            $enabled: '%hitsteps.enabled%'
+            $logger: '@?logger'
+        tags:
+            # After Symfony's ResponseListener (priority 0), so the Content-Type of the response is final.
+            - { name: kernel.event_listener, event: kernel.response, method: __invoke, priority: -64 }
+            - { name: monolog.logger, channel: contao.error }
