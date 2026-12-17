@@ -16,7 +16,7 @@ use Symfony\Component\HttpKernel\Bundle\AbstractBundle;
  */
 class HitstepsAnalyticsBundle extends AbstractBundle
 {
-    public const VERSION = '1.0.0';
+    public const VERSION = '1.0.1';
 
     protected string $extensionAlias = 'hitsteps';
 

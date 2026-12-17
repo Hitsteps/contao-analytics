@@ -4,7 +4,7 @@ Watch live visitors, page activity and heatmaps for your Contao website. Hitstep
 
 ## Get your tracking code
 
-[Create your free Hitsteps account](https://www.hitsteps.com/register.php?utm_source=contao&utm_medium=plugin&utm_campaign=contao_bundle), add your website and copy its tracking code.
+[Start your 7-day Pro trial](https://www.hitsteps.com/register.php?utm_source=contao&utm_medium=plugin&utm_campaign=contao_bundle), add your website and copy its tracking code.
 
 ## Requirements
 
