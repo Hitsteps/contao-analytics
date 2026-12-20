@@ -4,7 +4,7 @@ Watch live visitors, page activity and heatmaps for your Contao website. Hitstep
 
 ## Get your tracking code
 
-[Start your 7-day Pro trial](https://www.hitsteps.com/register.php?utm_source=contao&utm_medium=plugin&utm_campaign=contao_bundle), add your website and copy its tracking code.
+[Create your Hitsteps account](https://www.hitsteps.com/register.php?utm_source=contao&utm_medium=plugin&utm_campaign=contao_bundle), then add your website. Choose a plan and confirm a card to start your 7-day trial. Your subscription begins after the trial unless you cancel before it ends.
 
 ## Requirements
 
@@ -23,7 +23,7 @@ composer require hitsteps/contao-analytics
 
 ## Setup
 
-1. Copy your site code: the 32 characters that follow `code=` in the tracking code, in the Tracking Code section of your Hitsteps site settings. Add it to `config/config.yaml` of your website (create the file if it does not exist yet):
+1. If your account is awaiting trial activation, open Setup, find **Plugin or site builder** and select **Copy API key**. Use only the first 32 characters of the copied key. If your dashboard is available, open your site settings and find the **Tracking Code** section. Use only the first 32 characters following `code=` in the tracking snippet. Add it to `config/config.yaml` of your website (create the file if it does not exist yet):
 
 ```yaml
 hitsteps:
@@ -37,7 +37,7 @@ HITSTEPS_CODE=YOUR_SITE_CODE
 ```
 
 2. Rebuild the application cache, in the Contao Manager (System maintenance) or with `vendor/bin/contao-console cache:clear`.
-3. Open your website in a private window and watch your visit arrive in the Hitsteps dashboard.
+3. Open a public page of your website in a private window. If your account is awaiting trial activation and you are within seven days of signing up, return to **Setup → Verify installation**. Wait for **First visit recorded**. A message that the code was found means the script was detected; it is still waiting for a recorded visit. If that seven-day window has passed, activate your trial, then open a fresh visit to your website and check it in the Hitsteps dashboard. If your dashboard is already available, watch for your visit there.
 
 ## What it adds
 
