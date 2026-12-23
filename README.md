@@ -44,7 +44,7 @@ HITSTEPS_CODE=YOUR_SITE_CODE
 One script tag, placed before the closing `</head>` of your front end pages:
 
 ```html
-<script src="https://hitsteps.dev/code?code=YOUR_CODE" async></script>
+<script data-cfasync="false" src="https://hitsteps.dev/code?code=YOUR_CODE" async></script>
 ```
 
 The back end, the front end preview, error pages, files and non-HTML responses are left as they are. Pages that already carry a Hitsteps tracking code keep exactly one copy.
