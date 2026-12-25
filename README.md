@@ -2,9 +2,15 @@
 
 Watch live visitors, page activity and heatmaps for your Contao website. Hitsteps Analytics adds your Hitsteps tracking code to your public pages, so there is no layout or template to edit.
 
+![Hitsteps live visitors and visitor journey, example data](https://raw.githubusercontent.com/Hitsteps/contao-analytics/main/docs/images/live-visitors.png)
+
+![Hitsteps click heatmap on a page, example data](https://raw.githubusercontent.com/Hitsteps/contao-analytics/main/docs/images/click-heatmap.png)
+
+See each step for Contao, including how to check your first visit, in the [Contao install guide](https://www.hitsteps.com/plugin/?type=contao).
+
 ## Get your tracking code
 
-[Create your Hitsteps account](https://www.hitsteps.com/register.php?utm_source=contao&utm_medium=plugin&utm_campaign=contao_bundle), then add your website. Choose a plan and confirm a card to start your 7-day trial. Your subscription begins after the trial unless you cancel before it ends.
+[Create your Hitsteps account](https://www.hitsteps.com/register.php?utm_source=contao&utm_medium=plugin&utm_campaign=contao_bundle), then add your website. Choose a plan and confirm a card to start your 7-day trial. Billing starts after the trial unless you cancel before it ends.
 
 ## Requirements
 
